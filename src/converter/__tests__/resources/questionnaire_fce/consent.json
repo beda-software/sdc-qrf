@@ -28,6 +28,10 @@
                 "language": "application/x-fhir-query",
                 "expression": "Practitioner"
             },
+            "candidateExpression": {
+                "language": "application/x-fhir-query",
+                "expression": "Practitioner?active=true"
+            },
             "referenceResource": [
                 "Practitioner"
             ]

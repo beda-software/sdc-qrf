@@ -40,6 +40,7 @@ export enum ExtensionIdentifier {
     CalculatedExpression = 'http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-calculatedExpression',
     EnableWhenExpression = 'http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-enableWhenExpression',
     AnswerExpression = 'http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-answerExpression',
+    CandidateExpression = 'http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-candidateExpression',
     CqfExpression = 'http://hl7.org/fhir/StructureDefinition/cqf-expression',
     Variable = 'http://hl7.org/fhir/StructureDefinition/variable',
     MimeType = 'http://hl7.org/fhir/StructureDefinition/mimeType',
@@ -324,6 +325,9 @@ export const extensionTransformers: ExtensionTransformer = {
     },
     [ExtensionIdentifier.AnswerExpression]: {
         path: { extension: 'valueExpression', questionnaire: 'answerExpression' },
+    },
+    [ExtensionIdentifier.CandidateExpression]: {
+        path: { extension: 'valueExpression', questionnaire: 'candidateExpression' },
     },
     [ExtensionIdentifier.ChoiceColumn]: {
         transform: {

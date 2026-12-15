@@ -55,6 +55,9 @@ export interface FCEQuestionnaireItem extends QuestionnaireItem {
     /** NOTE: from extension http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-calculatedExpression */
     /** Calculated value for a question answer as determined by an evaluated expression. */
     calculatedExpression?: Expression;
+    /** NOTE: from extension http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-candidateExpression */
+    /** An expression that resolves to a list of candidate resources from which the item answer can be drawn. */
+    candidateExpression?: Expression;
     /** NOTE: from extension http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-choiceColumn */
     /** Guide for rendering multi-column choices */
     choiceColumn?: FCEQuestionnaireItemChoiceColumn[];
