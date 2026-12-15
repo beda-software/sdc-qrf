@@ -14107,6 +14107,9 @@ export interface QuestionnaireItem {
     /** NOTE: from extension http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-answerExpression */
     /** An expression (FHIRPath, CQL or FHIR Query) that resolves to a list of permitted answers for the question item or that establishes context for a group item. */
     answerExpression?: Expression;
+    /** NOTE: from extension http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-candidateExpression */
+    /** An expression that resolves to a list of candidate resources from which the item answer can be drawn. */
+    candidateExpression?: Expression;
     /** Permitted answer */
     answerOption?: QuestionnaireItemAnswerOption[];
     /** Valueset containing permitted answers */
