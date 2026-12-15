@@ -1,6 +1,6 @@
 ## 1.1.0-alpha.17
 
-- Add support for `candidateExpression` item extension
+- Convert `candidateExpression` item extension between FHIR and FCE
 
 ## 1.1.0-alpha.16
 
